@@ -1,0 +1,26 @@
+{"credit": "Boundaries: geoBoundaries (CC BY 4.0) / Natural Earth.",
+ "sources": {
+  "boundaries": "geoBoundaries gbOpen BGD ADM1 (8 divisions, 2015 vintage, built 2026-11; open licence, credit given) simplified with mapshaper; Natural Earth 50m admin-0 countries (public domain) clipped to 40E-100E, 0-32N",
+  "kaliakoir": "centre of the Hi-Tech Park frame in site/data/sat.json (Tech Global Institute KML outline)",
+  "tongi": "OpenStreetMap way 537326568 'Telephone Shilpa Sangstha Limited', Tongi (Nominatim, ODbL)",
+  "sirajganj": "OpenStreetMap node 1210691046, Sirajganj city centre (Nominatim, ODbL). The Economic Zone site itself was not found in OSM; the pin marks the city, so it is approximate",
+  "divisions": "approximate division headquarters (city centres), rounded to 0.01 degree; exact node sites are not announced",
+  "rasLaffan": "OpenStreetMap way 154795077, Ras Laffan (Nominatim, ODbL)",
+  "hormuz": "OpenStreetMap relation 9326284, Strait of Hormuz (Nominatim, ODbL)",
+  "moheshkhali": "OpenStreetMap node 9137640399, Moheshkhali (Nominatim, ODbL). The floating LNG terminals lie offshore; the pin is schematic"},
+ "points": [
+  {"id": "kaliakoir", "name": "Hi-Tech City, Kaliakoir", "lon": 90.230155, "lat": 24.067702},
+  {"id": "tongi", "name": "TSS factory, Tongi", "lon": 90.4007, "lat": 23.8912},
+  {"id": "sirajganj", "name": "Sirajganj Economic Zone", "lon": 89.7057, "lat": 24.4572, "approx": true},
+  {"id": "dhaka", "name": "Dhaka", "lon": 90.41, "lat": 23.81, "division": true},
+  {"id": "chattogram", "name": "Chattogram", "lon": 91.78, "lat": 22.36, "division": true},
+  {"id": "rajshahi", "name": "Rajshahi", "lon": 88.60, "lat": 24.37, "division": true},
+  {"id": "khulna", "name": "Khulna", "lon": 89.54, "lat": 22.85, "division": true},
+  {"id": "barisal", "name": "Barisal", "lon": 90.35, "lat": 22.70, "division": true},
+  {"id": "sylhet", "name": "Sylhet", "lon": 91.87, "lat": 24.89, "division": true},
+  {"id": "rangpur", "name": "Rangpur", "lon": 89.28, "lat": 25.74, "division": true},
+  {"id": "mymensingh", "name": "Mymensingh", "lon": 90.42, "lat": 24.75, "division": true},
+  {"id": "raslaffan", "name": "Ras Laffan, Qatar", "lon": 51.5332, "lat": 25.8977},
+  {"id": "hormuz", "name": "Strait of Hormuz", "lon": 56.2028, "lat": 26.4494},
+  {"id": "moheshkhali", "name": "Floating terminals off Moheshkhali", "lon": 91.9678, "lat": 21.5197}
+ ]}
